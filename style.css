@@ -1,0 +1,106 @@
+/* Kleuren thema */
+:root {
+    --bg-color: #e0f2fe;    /* Lichtblauw */
+    --primary: #0ea5e9;     /* Hemelblauw */
+    --dark-blue: #0369a1;
+    --ghost-color: #334155; /* Donkergrijs voor Ghost Mode */
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--bg-color);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 320px;
+}
+
+h1 { color: var(--primary); margin-bottom: 10px; }
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 2px solid #bae6fd;
+    border-radius: 8px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+button {
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover { background-color: var(--dark-blue); }
+
+/* Chat Layout */
+.chat-container {
+    width: 95vw;
+    height: 90vh;
+    background: var(--white);
+    display: flex;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+.sidebar {
+    width: 280px;
+    background: #f0f9ff;
+    border-right: 1px solid #bae6fd;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-header {
+    padding: 20px;
+    font-weight: bold;
+    background: var(--primary);
+    color: white;
+}
+
+.main-chat { flex-grow: 1; display: flex; flex-direction: column; }
+
+header {
+    padding: 15px 20px;
+    background: var(--primary);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#ghost-btn { background: #075985; font-size: 12px; padding: 8px 15px; }
+
+.messages {
+    flex-grow: 1;
+    padding: 20px;
+    background: #f8fafc;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.input-area { padding: 20px; border-top: 1px solid #e2e8f0; display: flex; gap: 10px; }
+
+/* Ghost Mode effect */
+.ghost-active { background-color: var(--ghost-color) !important; }
+.ghost-message { color: #94a3b8; font-style: italic; }
